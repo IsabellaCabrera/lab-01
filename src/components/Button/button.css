@@ -1,0 +1,18 @@
+.btn {
+    padding: 12px 60px;
+    border: none;
+    border-radius: 999px;
+    font-size: 18px;
+}
+
+.btn.primary {
+    color: #4D6EFF;
+}
+
+.btn.secondary {
+    color: #fff;
+    font-weight: 600;
+    background: rgba(0, 0, 0, 0.448);
+    backdrop-filter: saturate(180%) blur(16px);
+    -webkit-backdrop-filter: saturate(180%) blur(16px);
+}

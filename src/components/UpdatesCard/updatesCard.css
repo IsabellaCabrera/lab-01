@@ -1,0 +1,29 @@
+.updates-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 16px;
+    border-radius: 10px;
+
+    height: 400px;
+
+    background-position: center;
+    background-size: cover;
+}
+
+.updates-card.big {
+    grid-column: span 2;
+}
+
+.tag {
+    align-self: flex-end;
+    padding: 1px 3px;
+    background-color: red;
+    border-radius: 999px;
+    color: #fff;
+}
+
+.updates-card-info {
+    color: #fff;
+}

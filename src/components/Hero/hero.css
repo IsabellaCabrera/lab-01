@@ -1,0 +1,40 @@
+.hero {
+    height: 100dvh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 0 80px;
+
+    background-image: url('https://fastcdn.hoyoverse.com/content-v2/plat/114197/d1a08548e2b9b580c71ab5824206199e_7487737953143514828.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.avatar-img {
+    width: 60px;
+    border-radius: 10px;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction:  column;
+    gap: 20px;
+    width: 60%;
+    color: #fff;
+}
+
+.hero-subtitle {
+    font-size: 30px;
+}
+
+.hero-title {
+    font-size: 64px;
+}
+
+.hero-content .btn {
+    align-self: flex-start;
+}
+

@@ -1,0 +1,19 @@
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    list-style: none;
+}
+
+.link {
+    cursor: pointer;
+    color: #e8e8e8;
+    font-size: 18px;
+}
+
+.link:hover {
+    color: #ffffff;
+}
